@@ -19,7 +19,7 @@ const write=(name,content)=>fs.writeFileSync(output+'/'+name,content.replace(/<(
 const esc=s=>String(s).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;');
 const json=v=>JSON.stringify(v).replaceAll('<','\\u003c');
 const head=title=>`<!doctype html><html lang="pt-PT"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#254f40"><title>${esc(title)} · Caderno de cozinha</title><link rel="stylesheet" href="estilo.css">`;
-const header='<header><a href="index.html" class="brand">✳ Caderno de cozinha</a><a href="index.html#compras">Compras</a></header>';
+const header='<header><a href="index.html" class="brand">✳ Caderno de cozinha</a><nav aria-label="Navegação principal" style="display:flex;align-items:center;justify-content:flex-end;gap:12px;flex-wrap:wrap"><a href="index.html#compras">Compras</a><a href="natal/" style="color:#873e52;font-weight:700">🎄 Pai Natal Secreto</a></nav></header>';
 const data=()=>`<script type="module" src="livro.js"></script>`;
 const measure=(r,i)=>{const [name,n,u]=r.ingredientes[i];return `<span data-qty="${i}">${n===null?'q.b.':n+' '+esc(u)}</span> ${esc(name)}`;};
 const used=new Set();
@@ -52,6 +52,7 @@ write('index.html',head('À mesa')+`</head><body>${header}<main><p class="eyebro
 
 for (const file of ['estilo.css','livro.js','dados.js','receita.schema.json']) fs.copyFileSync(file,output+'/'+file);
 for (const dir of ['receitas','data']) fs.cpSync(dir,output+'/'+dir,{recursive:true});
+fs.cpSync('natal',output+'/natal',{recursive:true});
 if(fs.existsSync('assets')) fs.cpSync('assets',output+'/assets',{recursive:true});
 // Keep the historical Bring test URL without maintaining another recipe source.
 if(receitas.some(r=>r.slug==='tomate-com-manjericao')) fs.copyFileSync(output+'/tomate-com-manjericao.html',output+'/teste-bring.html');
