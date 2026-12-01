@@ -28,11 +28,11 @@ for(const [label,mutate] of Object.entries({
 test('build is deterministic; add/edit/delete updates index, pages, JSON-LD and removes stale files',{skip:!recipes.length},()=>{
   const dir=fs.mkdtempSync(path.join(os.tmpdir(),'caderno-test-'));
   try {
-    for(const name of ['gerar.mjs','package.json','dados.js','livro.js','estilo.css','receita.schema.json','scripts','receitas']) fs.cpSync(path.join(root,name),path.join(dir,name),{recursive:true});
+    for(const name of ['gerar.mjs','package.json','dados.js','livro.js','estilo.css','receita.schema.json','scripts','receitas','natal']) fs.cpSync(path.join(root,name),path.join(dir,name),{recursive:true});
     const build=()=>execFileSync(process.execPath,['gerar.mjs'],{cwd:dir});
     const read=name=>fs.readFileSync(path.join(dir,'public',name),'utf8');
     const index=()=>JSON.parse(read('data/receitas-index.json'));
-    build();const original=read('index.html');build();assert.equal(read('index.html'),original);
+    build();assert.match(read('natal/index.html'),/Pai Natal/);assert.match(read('natal/sorteio.csv'),/^nome,salt,iv,dados/);const original=read('index.html');assert.match(original,/href="natal\/"/);build();assert.equal(read('index.html'),original);
     const extra=structuredClone(recipes[0]);extra.id=extra.slug='receita-de-teste';extra.ordem=Math.max(...recipes.map(r=>r.ordem))+1;
     const file=path.join(dir,'receitas',extra.slug+'.json');
     fs.writeFileSync(file,JSON.stringify(extra));build();assert.equal(index().length,recipes.length+1);
