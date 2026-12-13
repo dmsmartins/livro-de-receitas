@@ -1,0 +1,504 @@
+{
+  "versao": 1,
+  "id": "acorda-de-polvo-com-caviar-de-coentros-e-limao",
+  "slug": "acorda-de-polvo-com-caviar-de-coentros-e-limao",
+  "ordem": 17,
+  "nome": "Açorda de polvo, tentáculo braseado, gema cremosa e caviar de coentros e limão",
+  "descricao": "Açorda de pão alentejano no caldo do polvo, com ventosas tostadas e pequenas pérolas cítricas de agar-agar.",
+  "imagem": null,
+  "categorias": [
+    "Pratos principais",
+    "Marisco"
+  ],
+  "etiquetas": [
+    "Polvo",
+    "Açorda",
+    "Cozinha portuguesa",
+    "Agar-agar"
+  ],
+  "porcoes": 4,
+  "minutos": 100,
+  "preparacao": 35,
+  "cozedura": 75,
+  "equipamento": [
+    "Tacho com tampa",
+    "Tacho largo",
+    "Frigideira pesada",
+    "Tacho pequeno",
+    "Faca e tábua",
+    "Colher de pau",
+    "Copo medidor",
+    "Copo alto e estreito",
+    "Pipeta ou seringa",
+    "Balança de precisão de 0,1 g",
+    "Passador fino",
+    "Varinha mágica",
+    "Taça com gelo",
+    "Termómetro de cozinha",
+    "Ralador fino"
+  ],
+  "antes": [
+    "Descongela o polvo no frigorífico durante 24–48 horas, fora do tempo indicado.",
+    "Conta com 1 h 40 se preparares as pérolas enquanto o polvo coze. Reserva tempo extra se o polvo demorar a amaciar.",
+    "Para servir às 20h com folga, arrefece o óleo às 17h45, prepara o extrato às 18h e começa a cozer o polvo às 18h30. Faz as pérolas às 18h35 e começa a verificar o polvo após 45 minutos de fervura suave. Reserva os últimos 25 minutos para a açorda e o empratamento."
+  ],
+  "ingredientes": [
+    {
+      "nome": "Polvo congelado",
+      "quantidade": 1.8,
+      "unidade": "kg",
+      "componente": "Polvo e caldo",
+      "notas": "Até 2 kg, limpo",
+      "opcional": false
+    },
+    {
+      "nome": "Cebola grande",
+      "quantidade": 1,
+      "unidade": "unidades",
+      "componente": "Polvo e caldo",
+      "notas": "",
+      "opcional": false
+    },
+    {
+      "nome": "Alho para o caldo",
+      "quantidade": 2,
+      "unidade": "dentes",
+      "componente": "Polvo e caldo",
+      "notas": "",
+      "opcional": false
+    },
+    {
+      "nome": "Louro",
+      "quantidade": 1,
+      "unidade": "folha",
+      "componente": "Polvo e caldo",
+      "notas": "",
+      "opcional": false
+    },
+    {
+      "nome": "Água para cozer o polvo",
+      "quantidade": 50,
+      "unidade": "ml",
+      "componente": "Polvo e caldo",
+      "notas": "",
+      "opcional": false
+    },
+    {
+      "nome": "Pimenta-preta em grão",
+      "quantidade": 5,
+      "unidade": "grãos",
+      "componente": "Polvo e caldo",
+      "notas": "",
+      "opcional": false
+    },
+    {
+      "nome": "Óleo de girassol",
+      "quantidade": 400,
+      "unidade": "ml",
+      "componente": "Caviar de coentros e limão",
+      "notas": "Banho de arrefecimento",
+      "opcional": false
+    },
+    {
+      "nome": "Folhas de coentros",
+      "quantidade": 40,
+      "unidade": "g",
+      "componente": "Caviar de coentros e limão",
+      "notas": "",
+      "opcional": false
+    },
+    {
+      "nome": "Água fria",
+      "quantidade": 120,
+      "unidade": "ml",
+      "componente": "Caviar de coentros e limão",
+      "notas": "",
+      "opcional": false
+    },
+    {
+      "nome": "Gelo",
+      "quantidade": null,
+      "unidade": "q.b.",
+      "componente": "Caviar de coentros e limão",
+      "notas": "",
+      "opcional": false
+    },
+    {
+      "nome": "Agar-agar em pó",
+      "quantidade": 1.5,
+      "unidade": "g",
+      "componente": "Caviar de coentros e limão",
+      "notas": "Para 100 ml de líquido final",
+      "opcional": false
+    },
+    {
+      "nome": "Sumo de limão",
+      "quantidade": 8,
+      "unidade": "ml",
+      "componente": "Caviar de coentros e limão",
+      "notas": "",
+      "opcional": false
+    },
+    {
+      "nome": "Sal fino",
+      "quantidade": 1,
+      "unidade": "pitada",
+      "componente": "Caviar de coentros e limão",
+      "notas": "",
+      "opcional": false
+    },
+    {
+      "nome": "Pão alentejano",
+      "quantidade": 400,
+      "unidade": "g",
+      "componente": "Açorda",
+      "notas": "Com 2–3 dias",
+      "opcional": false
+    },
+    {
+      "nome": "Caldo de polvo",
+      "quantidade": 800,
+      "unidade": "ml",
+      "componente": "Açorda",
+      "notas": "Da cozedura, até 1 litro, completando com água quente",
+      "opcional": false
+    },
+    {
+      "nome": "Alho para a açorda",
+      "quantidade": 6,
+      "unidade": "dentes",
+      "componente": "Açorda",
+      "notas": "",
+      "opcional": false
+    },
+    {
+      "nome": "Azeite virgem extra",
+      "quantidade": 80,
+      "unidade": "ml",
+      "componente": "Açorda",
+      "notas": "",
+      "opcional": false
+    },
+    {
+      "nome": "Vinho branco seco",
+      "quantidade": 70,
+      "unidade": "ml",
+      "componente": "Açorda",
+      "notas": "",
+      "opcional": false
+    },
+    {
+      "nome": "Coentros frescos",
+      "quantidade": 25,
+      "unidade": "g",
+      "componente": "Açorda",
+      "notas": "Separar talos e folhas",
+      "opcional": false
+    },
+    {
+      "nome": "Malagueta pequena",
+      "quantidade": 1,
+      "unidade": "unidade",
+      "componente": "Açorda",
+      "notas": "",
+      "opcional": true
+    },
+    {
+      "nome": "Sal",
+      "quantidade": null,
+      "unidade": "q.b.",
+      "componente": "Açorda",
+      "notas": "",
+      "opcional": false
+    },
+    {
+      "nome": "Pimenta-preta moída",
+      "quantidade": null,
+      "unidade": "q.b.",
+      "componente": "Açorda",
+      "notas": "",
+      "opcional": false
+    },
+    {
+      "nome": "Tentáculos cozidos",
+      "quantidade": 4,
+      "unidade": "unidades",
+      "componente": "Tentáculo braseado",
+      "notas": "Reservados do mesmo polvo",
+      "opcional": false
+    },
+    {
+      "nome": "Azeite para brasear",
+      "quantidade": 25,
+      "unidade": "ml",
+      "componente": "Tentáculo braseado",
+      "notas": "",
+      "opcional": false
+    },
+    {
+      "nome": "Alho esmagado",
+      "quantidade": 2,
+      "unidade": "dentes",
+      "componente": "Tentáculo braseado",
+      "notas": "",
+      "opcional": false
+    },
+    {
+      "nome": "Manteiga",
+      "quantidade": 15,
+      "unidade": "g",
+      "componente": "Tentáculo braseado",
+      "notas": "",
+      "opcional": false
+    },
+    {
+      "nome": "Paprika fumada",
+      "quantidade": 1,
+      "unidade": "pitada",
+      "componente": "Tentáculo braseado",
+      "notas": "",
+      "opcional": false
+    },
+    {
+      "nome": "Gemas pasteurizadas",
+      "quantidade": 4,
+      "unidade": "unidades",
+      "componente": "Finalização",
+      "notas": "",
+      "opcional": false
+    },
+    {
+      "nome": "Raspa de limão",
+      "quantidade": null,
+      "unidade": "q.b.",
+      "componente": "Finalização",
+      "notas": "",
+      "opcional": false
+    },
+    {
+      "nome": "Folhinhas de coentros",
+      "quantidade": null,
+      "unidade": "q.b.",
+      "componente": "Finalização",
+      "notas": "",
+      "opcional": false
+    },
+    {
+      "nome": "Azeite virgem extra para finalizar",
+      "quantidade": null,
+      "unidade": "q.b.",
+      "componente": "Finalização",
+      "notas": "",
+      "opcional": false
+    },
+    {
+      "nome": "Flor de sal",
+      "quantidade": null,
+      "unidade": "q.b.",
+      "componente": "Finalização",
+      "notas": "",
+      "opcional": false
+    }
+  ],
+  "passos": [
+    [
+      "Arrefecer o óleo",
+      "Leva o óleo ao congelador durante 30–45 minutos num copo alto e estreito.",
+      "Procura uma coluna de óleo de 12–15 cm."
+    ],
+    [
+      "Cozer o polvo",
+      "Num tacho frio, junta o polvo descongelado, a cebola cortada ao meio, o alho, o louro, a água e a pimenta. Tapa, aquece gradualmente e mantém em lume brando durante 45–60 minutos a partir do início da fervura.",
+      "Enquanto coze, prepara as pérolas. Testa o polvo na parte mais grossa de um tentáculo."
+    ],
+    [
+      "Extrair o sumo de coentros",
+      "Escalda as folhas 10 segundos em água a ferver e mergulha-as em água com gelo. Escorre, espreme ligeiramente e tritura com os 120 ml de água fria durante 1 minuto. Coa e mede 92 ml.",
+      "Usa um passador muito fino."
+    ],
+    [
+      "Ativar o agar-agar",
+      "Dispersa o agar nos 92 ml de extrato frio. Ferve durante 60 segundos, mexendo. Fora do lume, junta o sumo de limão e o sal. Deixa arrefecer até 50–55 °C.",
+      "Junta o limão só depois da fervura."
+    ],
+    [
+      "Formar o caviar",
+      "Com uma pipeta a 3 cm do óleo frio, deixa cair cinco gotas de teste. Se ficarem redondas, continua em pequenos lotes. Coa, passa por água fria, escorre e guarda tapado no frigorífico.",
+      "Aponta para pérolas de 3–4 mm."
+    ],
+    [
+      "Repousar e cortar o polvo",
+      "Deixa repousar 15 minutos no caldo, fora do lume. Reserva quatro tentáculos inteiros e corta o restante em pedaços de 1,5 cm. Coa e prova o caldo. Prepara 800–1000 ml, completando com água quente conforme necessário.",
+      "Prova antes de temperar."
+    ],
+    [
+      "Hidratar o pão",
+      "Rasga o pão, mantendo parte da côdea. Rega com 500 ml de caldo quente e deixa absorver durante 10 minutos.",
+      "Prepara a base aromática durante a demolha."
+    ],
+    [
+      "Aromatizar o azeite",
+      "Num tacho largo, aquece o azeite com cinco dentes de alho picados, os talos picados e a malagueta opcional durante 3–4 minutos em lume brando. Junta o vinho e reduz até quase secar.",
+      "Reserva as folhas e o último dente de alho."
+    ],
+    [
+      "Trabalhar a açorda",
+      "Junta o pão demolhado. Mexe com uma colher de pau em lume médio-baixo durante 8–12 minutos, adicionando o caldo quente aos poucos.",
+      "Deixa alguns pedaços de pão reconhecíveis."
+    ],
+    [
+      "Envolver o polvo",
+      "Nos últimos 2 minutos, envolve o polvo cortado, as folhas picadas e o último dente de alho ralado a gosto. Ajusta sal e pimenta e termina com um fio de azeite.",
+      "Adiciona o alho cru gradualmente."
+    ],
+    [
+      "Brasear os tentáculos",
+      "Seca bem os tentáculos e marca-os numa frigideira bem quente com azeite durante 45–60 segundos por lado. Baixa o lume, junta a manteiga e o alho esmagado e rega durante 20 segundos. Retira do lume e polvilha com paprika.",
+      "Trabalha em duas levas se necessário."
+    ],
+    [
+      "Empratar",
+      "Divide a açorda por quatro pratos fundos. Dispõe um tentáculo em curva e coloca uma gema numa pequena cavidade. Distribui o caviar em três pequenos grupos junto ao polvo. Termina com quatro ou cinco folhas, raspa de limão, azeite e flor de sal sobre a gema.",
+      "Coloca as pérolas no último momento e serve de imediato."
+    ]
+  ],
+  "detalhes": [
+    {
+      "usa": [
+        6
+      ],
+      "ponto": "Muito frio, ainda líquido.",
+      "porque": "A altura dá às gotas tempo para gelificarem durante a descida.",
+      "corrigir": "Se engrossar demasiado, deixa alguns minutos à temperatura ambiente."
+    },
+    {
+      "usa": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "ponto": "A faca entra com a facilidade com que atravessa uma batata cozida.",
+      "porque": "A cozedura prolongada em calor húmido amacia o tecido conjuntivo.",
+      "corrigir": "Se ainda resistir, verifica de 5 em 5 minutos. Junta um pouco de água quente se o fundo secar."
+    },
+    {
+      "usa": [
+        7,
+        8,
+        9
+      ],
+      "ponto": "Extrato verde vivo sem fibras.",
+      "porque": "O gelo interrompe a cozedura e a filtragem evita que a pipeta entupa.",
+      "corrigir": "Se faltar líquido, pressiona a polpa e completa com água até aos 92 ml."
+    },
+    {
+      "usa": [
+        7,
+        8,
+        10,
+        11,
+        12
+      ],
+      "ponto": "Mistura fluida e homogénea.",
+      "porque": "O calor dissolve o agar e a adição tardia do ácido limita a sua degradação.",
+      "corrigir": "Se gelificar antes de terminares, volta a aquecer até liquefazer."
+    },
+    {
+      "usa": [
+        6,
+        7,
+        8,
+        10,
+        11,
+        12
+      ],
+      "ponto": "As pérolas mantêm a forma e ficam gelificadas até ao centro.",
+      "porque": "A tensão superficial arredonda as gotas enquanto o frio fixa a forma.",
+      "corrigir": "Se achatadas, arrefece mais o óleo. Se formarem caudas, aquece um pouco o preparado. Se frágeis, verifica a fervura e o frio. Se demasiado firmes, experimenta 1,2 g de agar por 100 ml na próxima vez."
+    },
+    {
+      "usa": [
+        0,
+        14,
+        22
+      ],
+      "ponto": "Caldo saboroso, sem sal excessivo.",
+      "porque": "O pão absorve o líquido e concentra o sabor à medida que a água evapora.",
+      "corrigir": "Dilui um caldo salgado aos poucos ou reduz um caldo demasiado fraco."
+    },
+    {
+      "usa": [
+        13,
+        14
+      ],
+      "ponto": "Miolo húmido com alguma estrutura.",
+      "porque": "A côdea hidrata mais devagar e dá textura.",
+      "corrigir": "Se houver partes secas, acrescenta caldo às colheradas."
+    },
+    {
+      "usa": [
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "ponto": "Alho translúcido e aroma suave a vinho.",
+      "porque": "O calor moderado ajuda a extrair aromas sem queimar o alho.",
+      "corrigir": "Se o alho escurecer e ficar amargo, refaz a base."
+    },
+    {
+      "usa": [
+        13,
+        14
+      ],
+      "ponto": "A açorda espalha-se lentamente no prato.",
+      "porque": "O amido liga o caldo e a açorda engrossa ao repousar.",
+      "corrigir": "Se espessa, junta caldo. Se líquida, deixa evaporar um pouco antes de juntar o polvo."
+    },
+    {
+      "usa": [
+        0,
+        15,
+        18,
+        20,
+        21,
+        30
+      ],
+      "ponto": "Polvo quente e tenro, açorda brilhante.",
+      "porque": "O aquecimento breve preserva a textura e os aromas frescos.",
+      "corrigir": "Se o alho dominar, deixa cozinhar mais um instante em lume brando."
+    },
+    {
+      "usa": [
+        22,
+        23,
+        24,
+        25,
+        26
+      ],
+      "ponto": "Ventosas tostadas e interior macio.",
+      "porque": "A superfície seca favorece o dourado sem prolongar a cozedura.",
+      "corrigir": "Se largarem água, retira-os, seca-os e volta a aquecer a frigideira."
+    },
+    {
+      "usa": [
+        22,
+        27,
+        28,
+        29,
+        30,
+        31,
+        7,
+        10,
+        11
+      ],
+      "ponto": "Gema intacta e pérolas verdes visíveis.",
+      "porque": "O contraste cítrico equilibra a riqueza da gema e do azeite.",
+      "corrigir": "Se a açorda tiver engrossado, solta-a com um pouco de caldo quente antes de servir."
+    }
+  ]
+}
