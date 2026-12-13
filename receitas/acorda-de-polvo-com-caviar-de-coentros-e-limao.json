@@ -3,8 +3,8 @@
   "id": "acorda-de-polvo-com-caviar-de-coentros-e-limao",
   "slug": "acorda-de-polvo-com-caviar-de-coentros-e-limao",
   "ordem": 17,
-  "nome": "Açorda de polvo, tentáculo braseado, gema cremosa e caviar de coentros e limão",
-  "descricao": "Açorda de pão alentejano no caldo do polvo, com ventosas tostadas e pequenas pérolas cítricas de agar-agar.",
+  "nome": "Açorda de polvo, tentáculo braseado, gema cremosa e gel verde de coentros e limão",
+  "descricao": "Açorda de pão alentejano no caldo do polvo, com tentáculo tostado, gema cremosa e pontos de gel verde de coentros e limão.",
   "imagem": null,
   "categorias": [
     "Pratos principais",
@@ -28,8 +28,8 @@
     "Faca e tábua",
     "Colher de pau",
     "Copo medidor",
-    "Copo alto e estreito",
-    "Pipeta ou seringa",
+    "Travessa rasa",
+    "Frasco doseador de bico fino",
     "Balança de precisão de 0,1 g",
     "Passador fino",
     "Varinha mágica",
@@ -39,8 +39,8 @@
   ],
   "antes": [
     "Descongela o polvo no frigorífico durante 24–48 horas, fora do tempo indicado.",
-    "Conta com 1 h 40 se preparares as pérolas enquanto o polvo coze. Reserva tempo extra se o polvo demorar a amaciar.",
-    "Para servir às 20h com folga, arrefece o óleo às 17h45, prepara o extrato às 18h e começa a cozer o polvo às 18h30. Faz as pérolas às 18h35 e começa a verificar o polvo após 45 minutos de fervura suave. Reserva os últimos 25 minutos para a açorda e o empratamento."
+    "Prepara o gel enquanto o polvo coze ou com algumas horas de antecedência. Conta com 1 h 40 no total e reserva tempo extra se o polvo demorar a amaciar.",
+    "Para servir às 20h, começa a cozer o polvo às 18h25. Prepara o gel às 18h35 e tritura-o assim que solidificar. Verifica o polvo após 45 minutos de fervura suave. Reserva os últimos 25 minutos para a açorda e o empratamento."
   ],
   "ingredientes": [
     {
@@ -92,18 +92,10 @@
       "opcional": false
     },
     {
-      "nome": "Óleo de girassol",
-      "quantidade": 400,
-      "unidade": "ml",
-      "componente": "Caviar de coentros e limão",
-      "notas": "Banho de arrefecimento",
-      "opcional": false
-    },
-    {
       "nome": "Folhas de coentros",
       "quantidade": 40,
       "unidade": "g",
-      "componente": "Caviar de coentros e limão",
+      "componente": "Gel verde de coentros e limão",
       "notas": "",
       "opcional": false
     },
@@ -111,7 +103,7 @@
       "nome": "Água fria",
       "quantidade": 120,
       "unidade": "ml",
-      "componente": "Caviar de coentros e limão",
+      "componente": "Gel verde de coentros e limão",
       "notas": "",
       "opcional": false
     },
@@ -119,15 +111,15 @@
       "nome": "Gelo",
       "quantidade": null,
       "unidade": "q.b.",
-      "componente": "Caviar de coentros e limão",
+      "componente": "Gel verde de coentros e limão",
       "notas": "",
       "opcional": false
     },
     {
       "nome": "Agar-agar em pó",
-      "quantidade": 1.5,
+      "quantidade": 1,
       "unidade": "g",
-      "componente": "Caviar de coentros e limão",
+      "componente": "Gel verde de coentros e limão",
       "notas": "Para 100 ml de líquido final",
       "opcional": false
     },
@@ -135,7 +127,7 @@
       "nome": "Sumo de limão",
       "quantidade": 8,
       "unidade": "ml",
-      "componente": "Caviar de coentros e limão",
+      "componente": "Gel verde de coentros e limão",
       "notas": "",
       "opcional": false
     },
@@ -143,7 +135,7 @@
       "nome": "Sal fino",
       "quantidade": 1,
       "unidade": "pitada",
-      "componente": "Caviar de coentros e limão",
+      "componente": "Gel verde de coentros e limão",
       "notas": "",
       "opcional": false
     },
@@ -302,14 +294,9 @@
   ],
   "passos": [
     [
-      "Arrefecer o óleo",
-      "Leva o óleo ao congelador durante 30–45 minutos num copo alto e estreito.",
-      "Procura uma coluna de óleo de 12–15 cm."
-    ],
-    [
       "Cozer o polvo",
       "Num tacho frio, junta o polvo descongelado, a cebola cortada ao meio, o alho, o louro, a água e a pimenta. Tapa, aquece gradualmente e mantém em lume brando durante 45–60 minutos a partir do início da fervura.",
-      "Enquanto coze, prepara as pérolas. Testa o polvo na parte mais grossa de um tentáculo."
+      "Enquanto coze, prepara o gel. Testa o polvo na parte mais grossa de um tentáculo."
     ],
     [
       "Extrair o sumo de coentros",
@@ -318,13 +305,13 @@
     ],
     [
       "Ativar o agar-agar",
-      "Dispersa o agar nos 92 ml de extrato frio. Ferve durante 60 segundos, mexendo. Fora do lume, junta o sumo de limão e o sal. Deixa arrefecer até 50–55 °C.",
+      "Dispersa o agar nos 92 ml de extrato frio. Ferve durante 60 segundos, mexendo. Fora do lume, junta o sumo de limão e o sal. Verte numa travessa rasa e leva ao frigorífico durante 20–30 minutos ou até solidificar.",
       "Junta o limão só depois da fervura."
     ],
     [
-      "Formar o caviar",
-      "Com uma pipeta a 3 cm do óleo frio, deixa cair cinco gotas de teste. Se ficarem redondas, continua em pequenos lotes. Coa, passa por água fria, escorre e guarda tapado no frigorífico.",
-      "Aponta para pérolas de 3–4 mm."
+      "Triturar o gel verde",
+      "Corta o gel frio em cubos e tritura num copo estreito com a varinha mágica até ficar liso. Passa pelo coador fino, transfere para o frasco doseador e conserva no frigorífico até servir.",
+      "Mantém a lâmina submersa para evitar bolhas. Testa uma gota num prato."
     ],
     [
       "Repousar e cortar o polvo",
@@ -358,19 +345,11 @@
     ],
     [
       "Empratar",
-      "Divide a açorda por quatro pratos fundos. Dispõe um tentáculo em curva e coloca uma gema numa pequena cavidade. Distribui o caviar em três pequenos grupos junto ao polvo. Termina com quatro ou cinco folhas, raspa de limão, azeite e flor de sal sobre a gema.",
-      "Coloca as pérolas no último momento e serve de imediato."
+      "Divide a açorda por quatro pratos fundos. Dispõe um tentáculo em curva e coloca uma gema numa pequena cavidade. Deixa uma faixa de cerâmica livre junto à curva do tentáculo. Termina com quatro ou cinco folhas, raspa de limão, azeite e flor de sal sobre a gema.",
+      "No fim, coloca 5 a 7 pontos de gel verde de tamanhos diferentes na faixa livre, perto da açorda. Serve de imediato."
     ]
   ],
   "detalhes": [
-    {
-      "usa": [
-        6
-      ],
-      "ponto": "Muito frio, ainda líquido.",
-      "porque": "A altura dá às gotas tempo para gelificarem durante a descida.",
-      "corrigir": "Se engrossar demasiado, deixa alguns minutos à temperatura ambiente."
-    },
     {
       "usa": [
         0,
@@ -386,44 +365,43 @@
     },
     {
       "usa": [
+        6,
         7,
-        8,
-        9
+        8
       ],
       "ponto": "Extrato verde vivo sem fibras.",
-      "porque": "O gelo interrompe a cozedura e a filtragem evita que a pipeta entupa.",
+      "porque": "O gelo interrompe a cozedura e a filtragem remove as fibras que dificultam um acabamento liso.",
       "corrigir": "Se faltar líquido, pressiona a polpa e completa com água até aos 92 ml."
-    },
-    {
-      "usa": [
-        7,
-        8,
-        10,
-        11,
-        12
-      ],
-      "ponto": "Mistura fluida e homogénea.",
-      "porque": "O calor dissolve o agar e a adição tardia do ácido limita a sua degradação.",
-      "corrigir": "Se gelificar antes de terminares, volta a aquecer até liquefazer."
     },
     {
       "usa": [
         6,
         7,
-        8,
+        9,
         10,
-        11,
-        12
+        11
       ],
-      "ponto": "As pérolas mantêm a forma e ficam gelificadas até ao centro.",
-      "porque": "A tensão superficial arredonda as gotas enquanto o frio fixa a forma.",
-      "corrigir": "Se achatadas, arrefece mais o óleo. Se formarem caudas, aquece um pouco o preparado. Se frágeis, verifica a fervura e o frio. Se demasiado firmes, experimenta 1,2 g de agar por 100 ml na próxima vez."
+      "ponto": "A placa de gel está firme até ao centro e não escorre ao inclinar a travessa.",
+      "porque": "O calor dissolve o agar e a adição tardia do ácido limita a sua degradação.",
+      "corrigir": "Se continuar líquido depois de frio, confirma a pesagem do agar e volta a levantar fervura brevemente."
+    },
+    {
+      "usa": [
+        6,
+        7,
+        9,
+        10,
+        11
+      ],
+      "ponto": "O gel sai facilmente pelo bico e forma um ponto arredondado sem alastrar.",
+      "porque": "A trituração fragmenta o gel de agar em partículas minúsculas, dando-lhe uma textura fluida que mantém a forma no prato.",
+      "corrigir": "Se estiver demasiado espesso, tritura com água fria, algumas gotas de cada vez. Se ainda estiver granulado, tritura mais e volta a coar."
     },
     {
       "usa": [
         0,
-        14,
-        22
+        13,
+        21
       ],
       "ponto": "Caldo saboroso, sem sal excessivo.",
       "porque": "O pão absorve o líquido e concentra o sabor à medida que a água evapora.",
@@ -431,8 +409,8 @@
     },
     {
       "usa": [
-        13,
-        14
+        12,
+        13
       ],
       "ponto": "Miolo húmido com alguma estrutura.",
       "porque": "A côdea hidrata mais devagar e dá textura.",
@@ -440,11 +418,11 @@
     },
     {
       "usa": [
+        14,
         15,
         16,
         17,
-        18,
-        19
+        18
       ],
       "ponto": "Alho translúcido e aroma suave a vinho.",
       "porque": "O calor moderado ajuda a extrair aromas sem queimar o alho.",
@@ -452,8 +430,8 @@
     },
     {
       "usa": [
-        13,
-        14
+        12,
+        13
       ],
       "ponto": "A açorda espalha-se lentamente no prato.",
       "porque": "O amido liga o caldo e a açorda engrossa ao repousar.",
@@ -462,11 +440,11 @@
     {
       "usa": [
         0,
-        15,
-        18,
+        14,
+        17,
+        19,
         20,
-        21,
-        30
+        29
       ],
       "ponto": "Polvo quente e tenro, açorda brilhante.",
       "porque": "O aquecimento breve preserva a textura e os aromas frescos.",
@@ -474,11 +452,11 @@
     },
     {
       "usa": [
+        21,
         22,
         23,
         24,
-        25,
-        26
+        25
       ],
       "ponto": "Ventosas tostadas e interior macio.",
       "porque": "A superfície seca favorece o dourado sem prolongar a cozedura.",
@@ -486,17 +464,17 @@
     },
     {
       "usa": [
-        22,
+        21,
+        26,
         27,
         28,
         29,
         30,
-        31,
-        7,
-        10,
-        11
+        6,
+        9,
+        10
       ],
-      "ponto": "Gema intacta e pérolas verdes visíveis.",
+      "ponto": "Gema intacta e pontos verdes bem definidos, sem se misturarem com o azeite.",
       "porque": "O contraste cítrico equilibra a riqueza da gema e do azeite.",
       "corrigir": "Se a açorda tiver engrossado, solta-a com um pouco de caldo quente antes de servir."
     }
