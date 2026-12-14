@@ -3,8 +3,8 @@
   "id": "acorda-de-polvo-com-caviar-de-coentros-e-limao",
   "slug": "acorda-de-polvo-com-caviar-de-coentros-e-limao",
   "ordem": 17,
-  "nome": "Açorda de polvo, tentáculo braseado, gema cremosa e gel verde de coentros e limão",
-  "descricao": "Açorda de pão alentejano no caldo do polvo, com tentáculo tostado, gema cremosa e pontos de gel verde de coentros e limão.",
+  "nome": "Açorda cremosa de polvo com tentáculo braseado e gel verde de coentros e limão",
+  "descricao": "Pão alentejano no caldo do polvo, ligado com ovos batidos e cozinhados na açorda. O tentáculo braseado e o gel de coentros e limão completam o prato.",
   "imagem": null,
   "categorias": [
     "Pratos principais",
@@ -35,7 +35,8 @@
     "Varinha mágica",
     "Taça com gelo",
     "Termómetro de cozinha",
-    "Ralador fino"
+    "Ralador fino",
+    "Taça e garfo"
   ],
   "antes": [
     "Descongela o polvo no frigorífico durante 24–48 horas, fora do tempo indicado.",
@@ -252,11 +253,11 @@
       "opcional": false
     },
     {
-      "nome": "Gemas pasteurizadas",
-      "quantidade": 4,
+      "nome": "Ovos inteiros",
+      "quantidade": 3,
       "unidade": "unidades",
-      "componente": "Finalização",
-      "notas": "",
+      "componente": "Açorda",
+      "notas": "Bater e cozinhar na açorda.",
       "opcional": false
     },
     {
@@ -335,8 +336,13 @@
     ],
     [
       "Envolver o polvo",
-      "Nos últimos 2 minutos, envolve o polvo cortado, as folhas picadas e o último dente de alho ralado a gosto. Ajusta sal e pimenta e termina com um fio de azeite.",
+      "Envolve o polvo cortado, as folhas picadas e o último dente de alho ralado a gosto. Aquece durante cerca de 2 minutos, até o polvo estar quente. Ajusta o sal e a pimenta.",
       "Adiciona o alho cru gradualmente."
+    ],
+    [
+      "Ligar a açorda com os ovos",
+      "Bate os ovos inteiros numa taça. Reduz o lume para o mínimo. Junta aos ovos 2 a 3 colheres de sopa de açorda quente, uma de cada vez, mexendo sempre. Verte a mistura em fio no tacho e mexe continuamente, raspando o fundo e os lados. Cozinha em lume brando até atingir pelo menos 71 °C em toda a açorda. Retira do lume.",
+      "Confirma a temperatura em vários pontos, sem encostar a sonda ao tacho. Evita deixar ferver."
     ],
     [
       "Brasear os tentáculos",
@@ -345,7 +351,7 @@
     ],
     [
       "Empratar",
-      "Divide a açorda por quatro pratos fundos. Dispõe um tentáculo em curva e coloca uma gema numa pequena cavidade. Deixa uma faixa de cerâmica livre junto à curva do tentáculo. Termina com quatro ou cinco folhas, raspa de limão, azeite e flor de sal sobre a gema.",
+      "Divide a açorda por quatro pratos fundos. Dispõe um tentáculo em curva ao centro e deixa espaço na aba para o gel. Finaliza com folhas de coentros, raspa de limão, azeite e, se necessário, flor de sal no tentáculo.",
       "No fim, coloca 5 a 7 pontos de gel verde de tamanhos diferentes na faixa livre, perto da açorda. Serve de imediato."
     ]
   ],
@@ -443,12 +449,20 @@
         14,
         17,
         19,
-        20,
-        29
+        20
       ],
       "ponto": "Polvo quente e tenro, açorda brilhante.",
       "porque": "O aquecimento breve preserva a textura e os aromas frescos.",
       "corrigir": "Se o alho dominar, deixa cozinhar mais um instante em lume brando."
+    },
+    {
+      "usa": [
+        26,
+        13
+      ],
+      "ponto": "Açorda aveludada e uniforme, sem fios de ovo, com pelo menos 71 °C em todos os pontos medidos.",
+      "porque": "Aquecer os ovos gradualmente e mexer distribui o calor e ajuda a evitar grumos.",
+      "corrigir": "Se engrossar demasiado, junta uma colher de caldo quente e mexe. Volta a verificar a temperatura e continua em lume brando se necessário."
     },
     {
       "usa": [
@@ -465,17 +479,17 @@
     {
       "usa": [
         21,
-        26,
         27,
         28,
         29,
         30,
         6,
         9,
-        10
+        10,
+        13
       ],
-      "ponto": "Gema intacta e pontos verdes bem definidos, sem se misturarem com o azeite.",
-      "porque": "O contraste cítrico equilibra a riqueza da gema e do azeite.",
+      "ponto": "Açorda cremosa e pontos verdes bem definidos.",
+      "porque": "A acidez do gel equilibra a riqueza dos ovos e do azeite.",
       "corrigir": "Se a açorda tiver engrossado, solta-a com um pouco de caldo quente antes de servir."
     }
   ]
