@@ -1,0 +1,223 @@
+{
+  "versao": 1,
+  "id": "presentes-de-brownie",
+  "slug": "presentes-de-brownie",
+  "ordem": 21,
+  "nome": "Presentes de brownie com laços de glacé",
+  "descricao": "Quadrados de brownie com pedaços de chocolate branco, banhados em chocolate negro e decorados como pequenos presentes.",
+  "imagem": null,
+  "categorias": [
+    "Sobremesas"
+  ],
+  "etiquetas": [
+    "Natal",
+    "Chocolate",
+    "Brownies"
+  ],
+  "porcoes": 16,
+  "minutos": 180,
+  "preparacao": 40,
+  "cozedura": 20,
+  "equipamento": [
+    "Forma quadrada de 20 × 20 cm",
+    "Papel vegetal",
+    "Taças e espátula",
+    "Faca e garfo",
+    "Saco de pasteleiro"
+  ],
+  "antes": [
+    "Uma forma rende 16 quadrados de cerca de 5 cm. Para o dobro, usa duas formas iguais.",
+    "O tempo total inclui cerca de 2 horas para arrefecer o brownie, firmar a cobertura e secar o glacé."
+  ],
+  "ingredientes": [
+    {
+      "nome": "Chocolate negro de culinária",
+      "quantidade": 200,
+      "unidade": "g",
+      "componente": "Brownie",
+      "notas": "",
+      "opcional": false
+    },
+    {
+      "nome": "Manteiga",
+      "quantidade": 120,
+      "unidade": "g",
+      "componente": "Brownie",
+      "notas": "Mais um pouco para untar",
+      "opcional": false
+    },
+    {
+      "nome": "Açúcar amarelo",
+      "quantidade": 150,
+      "unidade": "g",
+      "componente": "Brownie",
+      "notas": "",
+      "opcional": false
+    },
+    {
+      "nome": "Ovos",
+      "quantidade": 3,
+      "unidade": "unidades",
+      "componente": "Brownie",
+      "notas": "",
+      "opcional": false
+    },
+    {
+      "nome": "Sal",
+      "quantidade": 1,
+      "unidade": "pitada",
+      "componente": "Brownie",
+      "notas": "",
+      "opcional": false
+    },
+    {
+      "nome": "Farinha de trigo",
+      "quantidade": 90,
+      "unidade": "g",
+      "componente": "Brownie",
+      "notas": "Sem fermento",
+      "opcional": false
+    },
+    {
+      "nome": "Fermento em pó",
+      "quantidade": 1,
+      "unidade": "c. chá",
+      "componente": "Brownie",
+      "notas": "Rasa",
+      "opcional": false
+    },
+    {
+      "nome": "Cacau em pó 100%",
+      "quantidade": 2,
+      "unidade": "c. sopa",
+      "componente": "Brownie",
+      "notas": "",
+      "opcional": false
+    },
+    {
+      "nome": "Chocolate branco",
+      "quantidade": 3,
+      "unidade": "barras",
+      "componente": "Brownie",
+      "notas": "3 a 4 filas de uma tablete, picadas, ou nozes",
+      "opcional": false
+    },
+    {
+      "nome": "Chocolate negro para o banho",
+      "quantidade": 200,
+      "unidade": "g",
+      "componente": "Cobertura",
+      "notas": "De culinária",
+      "opcional": false
+    },
+    {
+      "nome": "Óleo de coco",
+      "quantidade": 2,
+      "unidade": "c. sopa",
+      "componente": "Cobertura",
+      "notas": "Rasas",
+      "opcional": false
+    },
+    {
+      "nome": "Açúcar em pó",
+      "quantidade": 0.5,
+      "unidade": "chávena",
+      "componente": "Glacé",
+      "notas": "",
+      "opcional": false
+    },
+    {
+      "nome": "Água",
+      "quantidade": 1,
+      "unidade": "c. sopa",
+      "componente": "Glacé",
+      "notas": "Adicionar aos poucos",
+      "opcional": false
+    },
+    {
+      "nome": "Corante alimentar",
+      "quantidade": null,
+      "unidade": "q.b.",
+      "componente": "Glacé",
+      "notas": "Vermelho ou verde, conforme a concentração",
+      "opcional": true
+    }
+  ],
+  "passos": [
+    [
+      "Derreter o chocolate",
+      "Aquece o forno a 180 °C. Unta e forra a forma, deixando papel de fora para levantar o brownie. Derrete o chocolate negro com a manteiga em banho-maria suave.",
+      "Mantém a taça seca e retira do calor quando ainda houver pequenos pedaços."
+    ],
+    [
+      "Envolver a massa",
+      "Mistura o açúcar amarelo e incorpora os ovos um a um. Peneira o sal, a farinha, o fermento e o cacau sobre a taça. Envolve com a espátula e junta o chocolate branco picado ou as nozes.",
+      "Raspa o fundo da taça e para assim que desaparecer a farinha."
+    ],
+    [
+      "Cozer e cortar",
+      "Alisa a massa na forma e coze 15–20 minutos. Deixa arrefecer completamente, cerca de 1 hora. Apara os bordos e corta numa grelha de 4 por 4 ou em presentes de tamanhos variados.",
+      "Limpa a lâmina entre cortes."
+    ],
+    [
+      "Banhar os presentes",
+      "Derrete o chocolate do banho bem picado com o óleo de coco. Mergulha cada quadrado com um garfo, deixa escorrer e pousa sobre papel vegetal. Deixa solidificar cerca de 30 minutos.",
+      "Usa uma taça estreita e verte o chocolate por cima com uma colher quando o nível baixar."
+    ],
+    [
+      "Desenhar os laços",
+      "Mistura o açúcar em pó com água gota a gota até obteres uma pasta espessa. Divide e adiciona corante a gosto ou deixa branco. Corta uma ponta minúscula no saco. Desenha duas fitas cruzadas e duas voltas de laço no centro. Deixa secar cerca de 30 minutos antes de servir.",
+      "Testa o traço no papel antes de decorar."
+    ]
+  ],
+  "detalhes": [
+    {
+      "usa": [
+        0,
+        1
+      ],
+      "ponto": "Mistura lisa e morna depois de mexer.",
+      "porque": "O calor residual termina de derreter o chocolate.",
+      "corrigir": "Se estiver muito quente, deixa amornar antes de juntar os ovos."
+    },
+    {
+      "usa": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "ponto": "Massa espessa, sem bolsas de farinha.",
+      "porque": "Mexer pouco depois de juntar a farinha ajuda a manter o miolo tenro.",
+      "corrigir": "Desfaz grumos contra a parede da taça."
+    },
+    {
+      "usa": [],
+      "ponto": "Bordos firmes e palito com migalhas húmidas, sem massa líquida.",
+      "porque": "O chocolate ganha firmeza ao arrefecer e permite um corte limpo.",
+      "corrigir": "Se o palito sair com massa crua, prolonga em intervalos de 2 minutos. Se o brownie frio se desfizer, refrigera antes de cortar."
+    },
+    {
+      "usa": [
+        9,
+        10
+      ],
+      "ponto": "Camada fina que já não adere ao dedo.",
+      "porque": "O óleo torna o banho mais fluido, mas também o deixa mais sensível ao calor.",
+      "corrigir": "Se a cobertura continuar mole, leva ao frigorífico uns minutos."
+    },
+    {
+      "usa": [
+        11,
+        12,
+        13
+      ],
+      "ponto": "O fio mantém o relevo sem alastrar.",
+      "porque": "O excesso de líquido dilui o glacé e apaga o desenho.",
+      "corrigir": "Se escorrer, junta açúcar em pó. Se o fio se partir, acrescenta uma gota de água."
+    }
+  ]
+}

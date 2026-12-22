@@ -1,0 +1,139 @@
+{
+  "versao": 1,
+  "id": "suspiros-de-merengue-suico",
+  "slug": "suspiros-de-merengue-suico",
+  "ordem": 19,
+  "nome": "Suspiros de merengue suíço",
+  "descricao": "Pequenos suspiros secos e estaladiços, com a opção de os moldar em pinheirinhos.",
+  "imagem": null,
+  "categorias": [
+    "Sobremesas"
+  ],
+  "etiquetas": [
+    "Natal",
+    "Merengue",
+    "Aproveitamento de claras"
+  ],
+  "porcoes": 30,
+  "minutos": 170,
+  "preparacao": 20,
+  "cozedura": 120,
+  "equipamento": [
+    "Balança",
+    "Tacho e taça resistente ao calor",
+    "Termómetro",
+    "Batedeira",
+    "Saco de pasteleiro com bico estrelado",
+    "Tabuleiros e papel vegetal"
+  ],
+  "antes": [
+    "Rendimento aproximado para 30 unidades. Pesa as claras do crème brûlée e multiplica o peso por 2,33 para obter os gramas de açúcar. Para 120 g de claras usa 280 g de açúcar.",
+    "Limpa a taça e as varas de qualquer gordura. Pré-aquece o forno a 80 °C."
+  ],
+  "ingredientes": [
+    {
+      "nome": "Claras",
+      "quantidade": 150,
+      "unidade": "g",
+      "componente": null,
+      "notas": "Cerca de 4 claras L. Pesa depois de separar.",
+      "opcional": false
+    },
+    {
+      "nome": "Açúcar",
+      "quantidade": 350,
+      "unidade": "g",
+      "componente": null,
+      "notas": "Fino",
+      "opcional": false
+    },
+    {
+      "nome": "Cremor tártaro",
+      "quantidade": 0.25,
+      "unidade": "c. chá",
+      "componente": null,
+      "notas": "",
+      "opcional": false
+    },
+    {
+      "nome": "Sumo de limão",
+      "quantidade": 10,
+      "unidade": "gotas",
+      "componente": null,
+      "notas": "",
+      "opcional": false
+    },
+    {
+      "nome": "Corante alimentar",
+      "quantidade": null,
+      "unidade": "q.b.",
+      "componente": null,
+      "notas": "Gel ou pó",
+      "opcional": true
+    },
+    {
+      "nome": "Aroma alimentar",
+      "quantidade": null,
+      "unidade": "q.b.",
+      "componente": null,
+      "notas": "Sem óleo",
+      "opcional": true
+    }
+  ],
+  "passos": [
+    [
+      "Dissolver o açúcar",
+      "Mistura as claras com o açúcar em banho-maria suave, mexendo sempre. Para claras pasteurizadas próprias para bater, segue a versão original a 55–60 °C. Com claras de ovos comuns, aquece a mistura até 72 °C, mexendo e medindo em vários pontos.",
+      "Mantém o fundo da taça acima da água e a sonda afastada do metal."
+    ],
+    [
+      "Bater até formar picos",
+      "Retira do calor e bate cerca de 5 minutos. Junta cremor tártaro e limão. Continua até a taça arrefecer. Incorpora corante e aroma a gosto no fim.",
+      "Levanta as varas e observa a ponta do merengue."
+    ],
+    [
+      "Moldar e secar",
+      "Com o saco, forma montinhos de tamanho igual sobre papel vegetal. Para pinheiros, sobrepõe três estrelas cada vez menores. Seca a 80 °C durante 1–2 horas.",
+      "Testa um dos maiores após uma hora, deixando-o arrefecer antes de abrir."
+    ],
+    [
+      "Arrefecer e guardar",
+      "Desliga o forno e deixa arrefecer com a porta entreaberta cerca de 30 minutos. Guarda em caixa hermética assim que estiverem frios.",
+      "Mantém a caixa longe do vapor da cozinha."
+    ]
+  ],
+  "detalhes": [
+    {
+      "usa": [
+        0,
+        1
+      ],
+      "ponto": "Mistura homogénea, sem grãos numa gota arrefecida.",
+      "porque": "O calor facilita a dissolução do açúcar. Mexer distribui o calor pelas claras.",
+      "corrigir": "Se aquecer depressa, levanta a taça e continua a mexer. Se formar grumos de ovo cozido, recomeça."
+    },
+    {
+      "usa": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "ponto": "Pico firme, liso e brilhante.",
+      "porque": "A acidez ajuda a estabilizar a espuma.",
+      "corrigir": "Se ainda estiver morno e mole, bate mais um pouco."
+    },
+    {
+      "usa": [],
+      "ponto": "Solta-se do papel e parte com o centro seco.",
+      "porque": "A altura determina quanto tempo a humidade demora a sair.",
+      "corrigir": "Se o centro colar, prolonga em intervalos de 15 minutos."
+    },
+    {
+      "usa": [],
+      "ponto": "Superfície seca ao toque.",
+      "porque": "O açúcar absorve a humidade do ar.",
+      "corrigir": "Se amolecerem, seca de novo a 80 °C e arrefece antes de fechar a caixa."
+    }
+  ]
+}

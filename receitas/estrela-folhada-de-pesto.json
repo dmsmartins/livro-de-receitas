@@ -1,0 +1,158 @@
+{
+  "versao": 1,
+  "id": "estrela-folhada-de-pesto",
+  "slug": "estrela-folhada-de-pesto",
+  "ordem": 18,
+  "nome": "Estrela folhada de pesto, mozzarella e tomate seco",
+  "descricao": "Duas folhas de massa escondem um recheio de manjericão e tomate. Cada par de tiras forma uma ponta que se destaca à mão.",
+  "imagem": null,
+  "categorias": [
+    "Entradas"
+  ],
+  "etiquetas": [
+    "Natal",
+    "Massa folhada",
+    "Pesto"
+  ],
+  "porcoes": 8,
+  "minutos": 45,
+  "preparacao": 20,
+  "cozedura": 25,
+  "equipamento": [
+    "Tabuleiro e papel vegetal",
+    "Copo de 7 cm",
+    "Faca afiada",
+    "Pincel"
+  ],
+  "antes": [
+    "Uma estrela dá oito pontas. Para duplicar, monta duas estrelas.",
+    "Podes montá-la algumas horas antes e guardá-la tapada no frigorífico. Pincela só antes de cozer."
+  ],
+  "ingredientes": [
+    {
+      "nome": "Massa folhada redonda",
+      "quantidade": 2,
+      "unidade": "placas",
+      "componente": null,
+      "notas": "Do mesmo diâmetro, frias",
+      "opcional": false
+    },
+    {
+      "nome": "Pesto de manjericão",
+      "quantidade": 3,
+      "unidade": "c. sopa",
+      "componente": null,
+      "notas": "Até 4, se necessário",
+      "opcional": false
+    },
+    {
+      "nome": "Mozzarella ralada",
+      "quantidade": 100,
+      "unidade": "g",
+      "componente": null,
+      "notas": "De baixa humidade",
+      "opcional": false
+    },
+    {
+      "nome": "Tomate seco em azeite",
+      "quantidade": 5,
+      "unidade": "unidades",
+      "componente": null,
+      "notas": "5 a 6, bem escorridos",
+      "opcional": false
+    },
+    {
+      "nome": "Ovo",
+      "quantidade": 1,
+      "unidade": "unidade",
+      "componente": null,
+      "notas": "",
+      "opcional": false
+    },
+    {
+      "nome": "Orégãos",
+      "quantidade": null,
+      "unidade": "q.b.",
+      "componente": null,
+      "notas": "",
+      "opcional": true
+    },
+    {
+      "nome": "Sementes de sésamo",
+      "quantidade": null,
+      "unidade": "q.b.",
+      "componente": null,
+      "notas": "",
+      "opcional": true
+    },
+    {
+      "nome": "Queijo creme",
+      "quantidade": 1,
+      "unidade": "c. sopa",
+      "componente": null,
+      "notas": "Para suavizar o pesto",
+      "opcional": true
+    }
+  ],
+  "passos": [
+    [
+      "Preparar o recheio",
+      "Aquece o forno a 190 °C. Seca o tomate com papel de cozinha, pica-o e mistura com o pesto. Se estiver muito intenso, junta o queijo creme.",
+      "Deixa a massa no frio enquanto picas o tomate."
+    ],
+    [
+      "Sobrepor os discos",
+      "Abre uma placa sobre o papel no tabuleiro. Espalha o recheio até 1 cm da borda, distribui o queijo e, se quiseres, os orégãos. Cobre com a segunda placa.",
+      "Espalha até ao centro para que cada ponta leve recheio."
+    ],
+    [
+      "Formar oito pontas",
+      "Marca o centro com o copo sem cortar. A partir do contorno, corta até à borda em quartos, depois em oitavos e por fim em 16 tiras. Torce cada par duas vezes para fora, em sentidos opostos, e aperta as duas extremidades uma contra a outra.",
+      "Deixa o centro intacto."
+    ],
+    [
+      "Dourar e servir",
+      "Retira o copo. Pincela com ovo batido, polvilha com sésamo a gosto e coze 20–25 minutos. Deixa repousar 5 minutos e serve morna.",
+      "Evita pincelar os cortes."
+    ]
+  ],
+  "detalhes": [
+    {
+      "usa": [
+        1,
+        3,
+        7
+      ],
+      "ponto": "Pasta fácil de espalhar, sem azeite à volta.",
+      "porque": "O excesso de óleo torna as camadas escorregadias.",
+      "corrigir": "Retira o azeite à superfície com uma colher."
+    },
+    {
+      "usa": [
+        0,
+        1,
+        2,
+        3,
+        5
+      ],
+      "ponto": "Discos alinhados, sem montes de queijo.",
+      "porque": "Uma camada fina permite torcer as tiras sem rasgar.",
+      "corrigir": "Se a massa amolecer, refrigera 10 minutos."
+    },
+    {
+      "usa": [],
+      "ponto": "Oito pontas unidas em torno do disco central.",
+      "porque": "As torções simétricas expõem o recheio e equilibram a estrela.",
+      "corrigir": "Se uma ponta abrir, limpa o recheio das extremidades e volta a apertar."
+    },
+    {
+      "usa": [
+        4,
+        6
+      ],
+      "ponto": "Base firme e centro folhado, bem dourado.",
+      "porque": "O vapor separa as camadas e o ovo pode colar os bordos.",
+      "corrigir": "Se o topo dourar cedo, protege com alumínio e continua até a base ficar estaladiça."
+    }
+  ]
+}

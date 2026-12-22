@@ -1,0 +1,174 @@
+{
+  "versao": 1,
+  "id": "creme-brulee-de-clementina",
+  "slug": "creme-brulee-de-clementina",
+  "ordem": 20,
+  "nome": "Crème brûlée de clementina",
+  "descricao": "Creme de raspa e sumo de clementina servido na própria casca, com uma camada fina de caramelo quebradiço.",
+  "imagem": null,
+  "categorias": [
+    "Sobremesas"
+  ],
+  "etiquetas": [
+    "Natal",
+    "Citrinos",
+    "Granizado"
+  ],
+  "porcoes": 10,
+  "minutos": 345,
+  "preparacao": 30,
+  "cozedura": 60,
+  "equipamento": [
+    "Forma de muffins",
+    "Colher de chá",
+    "Ralador fino",
+    "Vara de arames e jarro",
+    "Termómetro",
+    "Maçarico de cozinha"
+  ],
+  "antes": [
+    "Escolhe frutos firmes e de tamanho semelhante, com casca própria para consumo. Conta com pelo menos 4 horas de frio, idealmente uma noite.",
+    "Separa as claras para os suspiros. Podes preparar o granizado enquanto o creme coze."
+  ],
+  "ingredientes": [
+    {
+      "nome": "Clementinas",
+      "quantidade": 10,
+      "unidade": "unidades",
+      "componente": "Creme",
+      "notas": "Raspa de 2 e 40 ml de sumo retirado da polpa",
+      "opcional": false
+    },
+    {
+      "nome": "Gemas",
+      "quantidade": 4,
+      "unidade": "unidades",
+      "componente": "Creme",
+      "notas": "",
+      "opcional": false
+    },
+    {
+      "nome": "Açúcar",
+      "quantidade": 60,
+      "unidade": "g",
+      "componente": "Creme",
+      "notas": "",
+      "opcional": false
+    },
+    {
+      "nome": "Natas",
+      "quantidade": 200,
+      "unidade": "g",
+      "componente": "Creme",
+      "notas": "35% de gordura",
+      "opcional": false
+    },
+    {
+      "nome": "Leite",
+      "quantidade": 150,
+      "unidade": "ml",
+      "componente": "Creme",
+      "notas": "",
+      "opcional": false
+    },
+    {
+      "nome": "Açúcar para caramelizar",
+      "quantidade": 25,
+      "unidade": "g",
+      "componente": "Acabamento",
+      "notas": "",
+      "opcional": false
+    },
+    {
+      "nome": "Açúcar para o granizado",
+      "quantidade": 2,
+      "unidade": "c. sopa",
+      "componente": "Granizado",
+      "notas": "Ajusta à doçura da fruta",
+      "opcional": true
+    }
+  ],
+  "passos": [
+    [
+      "Preparar as cascas",
+      "Aquece o forno a 110 °C. Lava e seca a fruta. Rala superficialmente a parte cor de laranja de duas clementinas antes de cortar as tampas. Escava com uma colher, guarda a polpa e encaixa as cascas na forma.",
+      "Usa a forma para as manter direitas sem cortar a base."
+    ],
+    [
+      "Misturar sem fazer espuma",
+      "Espreme e coa a polpa necessária para obter 40 ml de sumo por 10 doses. Mistura as gemas com o açúcar e a raspa. Incorpora as natas e o leite, depois o sumo em fio. Distribui pelas cascas, deixando 5 mm livres.",
+      "Usa um jarro e retira as bolhas da superfície com uma colher."
+    ],
+    [
+      "Cozer lentamente",
+      "Leva ao forno cerca de 1 hora. Verifica a partir dos 50 minutos. Procura 80–82 °C no centro, sem encostar a sonda à casca.",
+      "Retira primeiro as unidades mais pequenas se já estiverem no ponto."
+    ],
+    [
+      "Arrefecer e refrigerar",
+      "Deixa sair o vapor durante cerca de 15 minutos. Leva ao frigorífico pelo menos 4 horas e cobre assim que estiverem frias.",
+      "Mantém as cascas apoiadas e reserva o açúcar para o fim."
+    ],
+    [
+      "Queimar o açúcar",
+      "Mesmo antes de servir, espalha uma película de açúcar em cada creme. Passa o maçarico em movimento sem atingir a casca. Espera um minuto antes de servir.",
+      "Em alternativa, usa brevemente o grelhador já quente, em suporte metálico e sempre sob vigilância."
+    ]
+  ],
+  "detalhes": [
+    {
+      "usa": [
+        0
+      ],
+      "ponto": "Cascas inteiras, sem sumo acumulado.",
+      "porque": "A parte branca da casca pode dar amargor.",
+      "corrigir": "Se alguma romper, usa um ramequim para essa dose."
+    },
+    {
+      "usa": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "ponto": "Creme líquido uniforme, quase sem espuma.",
+      "porque": "O ar em excesso deixa pequenas cavidades na superfície.",
+      "corrigir": "Se houver fios de gema, passa pelo coador antes de encher."
+    },
+    {
+      "usa": [],
+      "ponto": "Bordos firmes e centro a tremer ligeiramente em bloco.",
+      "porque": "As gemas espessam com o calor e o creme ganha firmeza no frio.",
+      "corrigir": "Se o centro ondular como líquido, verifica de 5 em 5 minutos."
+    },
+    {
+      "usa": [],
+      "ponto": "Creme frio e firme à superfície.",
+      "porque": "O frio estabiliza a textura e facilita caramelizar sem aquecer o interior.",
+      "corrigir": "Se houver condensação, absorve-a com a ponta de papel de cozinha."
+    },
+    {
+      "usa": [
+        5
+      ],
+      "ponto": "Caramelo âmbar que parte à colher.",
+      "porque": "Uma camada fina derrete rapidamente e aquece pouco o creme.",
+      "corrigir": "Se houver zonas brancas, passa a chama apenas sobre essas zonas."
+    }
+  ],
+  "complemento": {
+    "nome": "Granizado de clementina",
+    "nota": "Aproveita a polpa que sobrou depois de medir o sumo para o creme.",
+    "indices": [
+      0,
+      6
+    ],
+    "passos": [
+      "Retira os caroços, tritura a polpa com o açúcar e coa.",
+      "Congela num recipiente largo e raso durante cerca de 3 horas. Raspa com um garfo de hora a hora.",
+      "Serve numa taça pequena ao lado de cada clementina."
+    ],
+    "dica": "Se congelar num bloco, deixa amolecer uns minutos e raspa em camadas finas."
+  }
+}
